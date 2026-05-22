@@ -1,0 +1,6 @@
+{
+  "name": "English Listening Trainer",
+  "description": "An interactive, AI-powered English listening and dictation practice application tailored for legal, tech, and academic contexts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
